@@ -1,7 +1,7 @@
 {
-  "versionCode": 464,
-  "versionName": "qa-15f126f",
-  "sha256": "ef363bfcb51149979f3e66b6119736ad8570554df6b8ec0cd1769d92d1c18cf3",
-  "size": 15011494,
-  "notes": ""
+  "versionCode": 465,
+  "versionName": "qa-9534b12",
+  "sha256": "99dec2c26ce0cb70733d7fe2c2eb60fda5f95e325c5f28b89cc0e0a0207642da",
+  "size": 15011526,
+  "notes": "Open Backup & Restore in Settings or search for backup data. Connect your original music before restoring playlists, favorites and song details."
 }
