@@ -1,0 +1,7 @@
+{
+  "versionCode": 462,
+  "versionName": "qa-15f126f",
+  "sha256": "aa260fe1953c9fce4246f1feb318e997b9412074fff63751e33cd0b8e2943c51",
+  "size": 15011474,
+  "notes": "Check for signed Phone Candidate updates in Settings → About Zosimo Music. Includes download progress, reminders and Android installation confirmation."
+}
